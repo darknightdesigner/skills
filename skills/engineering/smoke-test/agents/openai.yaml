@@ -1,0 +1,3 @@
+interface:
+  display_name: "Smoke Test"
+  short_description: "Smoke test UI with an unbiased subagent"

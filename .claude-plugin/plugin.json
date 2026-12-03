@@ -1,7 +1,7 @@
 {
   "name": "darknightdesigner-skills",
   "version": "0.0.0",
-  "description": "Andres Gonzalez's agent skills for engineering workflows (sessions, PRs, code review, React), Framer (prompt conversion, style sync, dashboard mocks), and before/after UI videos.",
+  "description": "Andres Gonzalez's agent skills for engineering workflows (sessions, PRs, code review, smoke tests, React), Framer (prompt conversion, style sync, dashboard mocks), and before/after UI videos.",
   "author": {
     "name": "Andres Gonzalez",
     "url": "https://github.com/darknightdesigner"
@@ -19,6 +19,7 @@
     "./skills/engineering/no-use-effect",
     "./skills/engineering/publish-pr",
     "./skills/engineering/respond-code-review",
+    "./skills/engineering/smoke-test",
     "./skills/framer/convert-prompt",
     "./skills/framer/sync-styles",
     "./skills/framer/create-mock",

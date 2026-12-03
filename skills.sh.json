@@ -4,12 +4,13 @@
   "groupings": [
     {
       "title": "Engineering",
-      "description": "Skills for repo sessions, pull requests, code review, and React.",
+      "description": "Skills for repo sessions, pull requests, code review, smoke tests, and React.",
       "skills": [
         "new-session",
         "no-use-effect",
         "publish-pr",
-        "respond-code-review"
+        "respond-code-review",
+        "smoke-test"
       ]
     },
     {

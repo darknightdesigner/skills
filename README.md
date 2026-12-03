@@ -47,6 +47,7 @@ Cursor adapters live in `adapters/cursor/` and should be copied or symlinked int
 - **[no-use-effect](./skills/engineering/no-use-effect/SKILL.md)** - Replace direct `useEffect` calls with derived state, event handlers, data fetching, `useMountEffect`, or key resets.
 - **[publish-pr](./skills/engineering/publish-pr/SKILL.md)** - Publish a ready-for-review PR and follow through until checks pass and conflicts are resolved.
 - **[respond-code-review](./skills/engineering/respond-code-review/SKILL.md)** - Verify PR review feedback before acting, then fix, propose options, or reply.
+- **[smoke-test](./skills/engineering/smoke-test/SKILL.md)** - Thoroughly smoke test UI and behavior with an unbiased subagent, fixing root causes until it approves.
 
 ### framer
 
